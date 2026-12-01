@@ -1,0 +1,8 @@
+{
+  "name": "KasGaji — Kalkulator Pendapatan Bulanan",
+  "description": "Aplikasi kalkulator pendapatan bulanan otomatis untuk menghitung gaji pokok, tunjangan, lemburan, bonus, dan sumber pemasukan lainnya beserta estimasi take-home pay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
